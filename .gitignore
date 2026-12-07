@@ -4,3 +4,4 @@ Backend/.env
 node_modules/
 presentation.md
 Backend/logs
+BACKEND_AUDIT.md
